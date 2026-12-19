@@ -14,7 +14,7 @@ This file summarizes the projects on the portfolio at https://portfolio.stefando
 
 Therapeutic games for motor-skill recovery, played with Neuroblast's Motus controller and Aequa balance board. He owns games end to end, from prototype to release, working with artists on gameplay, shaders and UI. Company site: https://theneuroblast.com
 
-- Codebase Wiki & Code Search: internal tool for AI agents across Neuroblast's 20+ project codebase. A scheduled CI pipeline chunks changed code with Tree-sitter, embeds it with a local model and has an LLM write a Markdown wiki; the index is LanceDB on S3 with hybrid vector + keyword search, served to agents by an MCP search service on AWS. Agents use it to find existing features to reuse and to answer questions with citations to the source code.
+- Codebase Wiki & Code Search: internal tool for AI agents across Neuroblast's 20+ project codebase. A scheduled CI pipeline chunks changed code with Tree-sitter, embeds it with a local model and has an LLM write a Markdown wiki; the index is LanceDB on Cloudflare R2 with hybrid vector + keyword search, served to agents by an MCP search service on Cloudflare. Agents use it to find existing features to reuse and to answer questions with citations to the source code.
 - Honey Road: infinite 3D runner with a vertex shader that curves the whole screen, distance-based sunset shading, Ackermann steering, a custom lighting model, dithered transparency and object pooling.
 - World Traveler: city driving game with custom LOD solutions, a configurable vehicle controller, a custom lighting model and a camera rig with handmade speculative collision detection.
 - Turtle Quest: 2D infinite runner with parallax backgrounds and a vertex shader for 2D water waves.

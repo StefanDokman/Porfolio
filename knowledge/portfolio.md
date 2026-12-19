@@ -44,13 +44,13 @@ Stefan owns games end to end at Neuroblast, from prototype to release, working c
 
 ### Codebase Wiki & Code Search (Neuroblast, internal tool)
 
-An internal tool that gives AI agents a working knowledge of Neuroblast's entire codebase of 20+ projects. It is the first entry on the Neuroblast tab, listed as "Python · Tree-sitter · LanceDB · AWS · MCP". Stefan designed and built it.
+An internal tool that gives AI agents a working knowledge of Neuroblast's entire codebase of 20+ projects. It is the first entry on the Neuroblast tab, listed as "Python · Tree-sitter · LanceDB · Cloudflare · MCP". Stefan designed and built it.
 
 - Purpose: AI agents use it to find where a feature has already been implemented, so it can be reused in another project instead of being rebuilt, and to answer questions about the code with citations pointing to the source files.
 - Build: a scheduled CI pipeline parses the code with Tree-sitter, splitting it at function and class boundaries, and embeds each chunk with a local embedding model. An LLM writes a Markdown wiki with a page for each project and feature, kept in git.
 - Incremental updates: the pipeline tracks the last indexed commit of every repository and only re-embeds the files that changed since, so a small change doesn't rebuild everything.
-- Index: LanceDB stored on Amazon S3, combining vector (semantic) search with keyword search, so a query matches both what the code does and the exact names it uses.
-- Search: a search service on AWS exposes the index and the wiki to agents as an MCP server. It uses the same pinned embedding model that built the index.
+- Index: LanceDB stored on Cloudflare R2, combining vector (semantic) search with keyword search, so a query matches both what the code does and the exact names it uses.
+- Search: a search service on Cloudflare exposes the index and the wiki to agents as an MCP server. It uses the same pinned embedding model that built the index.
 - Results: every result carries its repository, file path, line range and commit, so agents can open the exact code in the repositories and cite it.
 
 ### Honey Road (Neuroblast)
