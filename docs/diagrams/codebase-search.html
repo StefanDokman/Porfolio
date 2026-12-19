@@ -9,6 +9,7 @@
   svg { display: block; font-family: Roboto, sans-serif; }
   .box { fill: #1f1f1f; stroke: #494949; stroke-width: 1.5; }
   .box.hl { stroke: #91C01D; stroke-width: 2.5; }
+  .div { stroke: #494949; stroke-width: 1.5; }
   .t { fill: #fff; font-weight: 700; font-size: 24px; }
   .s { fill: #bbb; font-size: 18px; }
   .lbl { fill: #91C01D; font-size: 18px; }
@@ -28,52 +29,69 @@
     </marker>
   </defs>
 
-  <!-- Codebase -->
-  <rect class="box" x="20" y="170" width="170" height="140" rx="12"/>
-  <text class="t" x="40" y="212">Codebase</text>
-  <text class="s" x="40" y="246">20+ projects</text>
+  <!-- Code repos -->
+  <rect class="box" x="20" y="30" width="170" height="140" rx="12"/>
+  <text class="t" x="40" y="72">Code repos</text>
+  <text class="s" x="40" y="106">20+ projects</text>
 
-  <!-- LLM wiki (built) -->
-  <rect class="box hl" x="326" y="40" width="210" height="140" rx="12"/>
-  <text class="t" x="346" y="82">LLM wiki</text>
-  <text class="s" x="346" y="116">Markdown pages</text>
-  <text class="s" x="346" y="142">per project, feature</text>
+  <!-- CI pipeline (built) -->
+  <rect class="box hl" x="300" y="30" width="220" height="140" rx="12"/>
+  <text class="t" x="320" y="72">CI pipeline</text>
+  <text class="s" x="320" y="106">Tree-sitter chunks</text>
+  <text class="s" x="320" y="130">local embeddings</text>
+  <text class="s" x="320" y="154">LLM-written wiki</text>
 
-  <!-- Hybrid code search (built) -->
-  <rect class="box hl" x="326" y="300" width="210" height="140" rx="12"/>
-  <text class="t" x="346" y="342">Code search</text>
-  <text class="s" x="346" y="376">vector + keyword</text>
-  <text class="s" x="346" y="402">index of the code</text>
+  <!-- Index + wiki (built) -->
+  <rect class="box hl" x="632" y="30" width="200" height="400" rx="12"/>
+  <text class="t" x="652" y="72">LanceDB</text>
+  <text class="s" x="652" y="106">on S3</text>
+  <text class="s" x="652" y="130">vector + keyword</text>
+  <text class="s" x="652" y="154">index</text>
+  <line class="div" x1="632" y1="230" x2="832" y2="230"/>
+  <text class="t" x="652" y="272">LLM wiki</text>
+  <text class="s" x="652" y="306">Markdown in git</text>
+  <text class="s" x="652" y="330">per project</text>
+  <text class="s" x="652" y="354">and feature</text>
+
+  <!-- Search service (built) -->
+  <rect class="box hl" x="300" y="290" width="220" height="140" rx="12"/>
+  <text class="t" x="320" y="332">Search service</text>
+  <text class="s" x="320" y="366">MCP server on AWS</text>
+  <text class="s" x="320" y="390">hybrid ranking</text>
 
   <!-- AI agent -->
-  <rect class="box" x="642" y="170" width="190" height="140" rx="12"/>
-  <text class="t" x="662" y="212">AI agent</text>
-  <text class="s" x="662" y="246">answers with</text>
-  <text class="s" x="662" y="270">citations, reuses</text>
-  <text class="s" x="662" y="294">features</text>
+  <rect class="box" x="20" y="290" width="170" height="140" rx="12"/>
+  <text class="t" x="40" y="332">AI agent</text>
+  <text class="s" x="40" y="366">e.g. Claude</text>
+  <text class="s" x="40" y="390">cites sources</text>
 
-  <!-- Build side (scheduled) -->
-  <path class="d" d="M192,215 H230 V110 H322" marker-end="url(#gr)"/>
-  <text class="dl" x="242" y="150">LLM</text>
-  <text class="dl" x="242" y="172">writes</text>
-  <path class="d" d="M192,265 H230 V370 H322" marker-end="url(#gr)"/>
-  <text class="dl" x="242" y="310">chunked,</text>
-  <text class="dl" x="242" y="332">indexed</text>
+  <!-- Build (scheduled) -->
+  <line class="d" x1="192" y1="100" x2="296" y2="100" marker-end="url(#gr)"/>
+  <text class="dl" x="204" y="66">changed</text>
+  <text class="dl" x="204" y="88">files</text>
+  <line class="d" x1="522" y1="100" x2="628" y2="100" marker-end="url(#gr)"/>
+  <text class="dl" x="534" y="88">updates</text>
 
-  <!-- Agent reads the wiki files directly -->
-  <path class="a" d="M538,110 H737 V166" marker-end="url(#g)"/>
-  <text class="lbl" x="556" y="98">reads pages</text>
+  <!-- Search -->
+  <line class="a" x1="630" y1="360" x2="526" y2="360" marker-end="url(#g)"/>
+  <text class="lbl" x="534" y="326">reads index</text>
+  <text class="lbl" x="534" y="348">+ wiki</text>
+  <line class="a" x1="192" y1="335" x2="296" y2="335" marker-end="url(#g)"/>
+  <text class="lbl" x="204" y="323">query</text>
+  <line class="a" x1="298" y1="385" x2="196" y2="385" marker-end="url(#g)"/>
+  <text class="lbl" x="204" y="411">code +</text>
+  <text class="lbl" x="204" y="433">file paths</text>
 
-  <!-- Agent <-> code search -->
-  <path class="a" d="M690,312 V345 H540" marker-end="url(#g)"/>
-  <text class="lbl" x="556" y="335">query</text>
-  <path class="a" d="M538,395 H770 V316" marker-end="url(#g)"/>
-  <text class="lbl" x="556" y="421">ranked code</text>
-  <text class="lbl" x="556" y="443">+ file paths</text>
+  <!-- Agent opens the cited code -->
+  <line class="a" x1="105" y1="288" x2="105" y2="176" marker-end="url(#g)"/>
+  <text class="lbl" x="119" y="226">reads</text>
+  <text class="lbl" x="119" y="248">cited code</text>
 
   <!-- Legend -->
-  <line class="d" x1="20" y1="439" x2="53" y2="439"/>
-  <text class="dl" x="64" y="445">scheduled rebuild</text>
+  <line class="d" x1="20" y1="462" x2="53" y2="462"/>
+  <text class="dl" x="64" y="468">scheduled build</text>
+  <line class="a" x1="300" y1="462" x2="336" y2="462"/>
+  <text class="lbl" x="346" y="468">search</text>
 </svg>
 </body>
 </html>
