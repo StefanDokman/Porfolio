@@ -40,7 +40,16 @@ On the site: the Neuroblast tab (https://portfolio.stefandokman.com/#neuroblast)
 
 Neuroblast makes therapeutic games for motor-skill recovery. The games are played with Neuroblast's own hardware, the Motus controller and the Aequa balance board, and are distributed through the company's own Android platform, so the portfolio can't link to the games themselves; each one links to the Neuroblast website instead.
 
-Stefan owns games end to end at Neuroblast, from prototype to release, working closely with artists on gameplay, shaders and UI. All eight Neuroblast games below are Unity mobile games.
+Stefan owns games end to end at Neuroblast, from prototype to release, working closely with artists on gameplay, shaders and UI. The tab opens with an internal AI tool Stefan built for the company's codebase, followed by eight Neuroblast games, all of them Unity mobile games.
+
+### Codebase Wiki & Code Search (Neuroblast, internal tool)
+
+An internal tool that gives AI agents a working knowledge of Neuroblast's entire codebase of 20+ projects. It is the first entry on the Neuroblast tab, listed as "LLM · Vector + Keyword Search".
+
+- Stefan designed and built an LLM wiki that documents each project and its features.
+- Stefan also built a hybrid code search that combines vector (semantic) search with keyword search, so a query matches both what the code does and the exact names it uses.
+- AI agents use it to find where a feature has already been implemented, so it can be reused in another project instead of being rebuilt.
+- Agents also use it to answer questions about the code, with citations pointing to the source files.
 
 ### Honey Road (Neuroblast)
 
