@@ -247,6 +247,8 @@ A multiplayer web version of the Flip 7 card game.
 
 Online Texas Hold'em for up to 10 players.
 
+This game is a recreation of a project Stefan built for a client, with AI-generated art.
+
 - Each table is a Durable Object that runs the full rules engine (raises, side pots, all-in runouts, split pots) and sends each player a view with only their own hole cards.
 - The host sets the starting chips, the starting blinds, and the level where the blinds stop doubling.
 - Turn timers run on server alarms: a player who disconnects is checked or folded automatically, and is removed if still gone when it is their turn to act in the next hand.
@@ -258,6 +260,8 @@ Online Texas Hold'em for up to 10 players.
 - Tech: JavaScript, PixiJS, Cloudflare Workers.
 
 Online multiplayer blackjack for up to 7 players against the dealer.
+
+This game is a recreation of a project Stefan built for a client, with AI-generated art.
 
 - Each table is a Durable Object that runs the full rules engine: a 6-deck shoe with a cut card, a dealer who peeks for blackjack and stands on all 17s, naturals paying 3:2, doubling, and splitting up to four hands, with one card each on split aces.
 - Players join by invite link, and anyone joining a full table watches until a seat opens.
