@@ -46,8 +46,9 @@ Stefan owns games end to end at Neuroblast, from prototype to release, working c
 
 An internal tool that gives AI agents a working knowledge of Neuroblast's entire codebase of 20+ projects. It is the first entry on the Neuroblast tab, listed as "LLM · Vector + Keyword Search".
 
-- Stefan designed and built an LLM wiki that documents each project and its features.
-- Stefan also built a hybrid code search that combines vector (semantic) search with keyword search, so a query matches both what the code does and the exact names it uses.
+- Stefan designed and built an LLM wiki that documents each project and its features. An LLM writes the wiki as Markdown pages, one per project and feature, and agents read those pages directly.
+- Stefan also built a hybrid code search that combines vector (semantic) search with keyword search, so a query matches both what the code does and the exact names it uses. The search indexes the source code and returns ranked code with file paths.
+- Both the wiki and the code index are rebuilt on a schedule, so they keep up with changes across the projects.
 - AI agents use it to find where a feature has already been implemented, so it can be reused in another project instead of being rebuilt.
 - Agents also use it to answer questions about the code, with citations pointing to the source files.
 

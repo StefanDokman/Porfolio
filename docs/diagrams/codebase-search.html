@@ -2,6 +2,7 @@
 <html>
 <head>
 <meta charset="utf-8">
+<!-- Source of posters/CodebaseSearchDiagram.webp. Render at 852x480, deviceScaleFactor 2. -->
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
 <style>
   html, body { margin: 0; padding: 0; background: #282828; }
@@ -27,61 +28,52 @@
     </marker>
   </defs>
 
-  <!-- AI agent -->
-  <rect class="box" x="20" y="40" width="200" height="140" rx="12"/>
-  <text class="t" x="40" y="82">AI agent</text>
-  <text class="s" x="40" y="116">working in any</text>
-  <text class="s" x="40" y="142">project</text>
-
-  <!-- Hybrid search (highlighted) -->
-  <rect class="box hl" x="326" y="40" width="200" height="140" rx="12"/>
-  <text class="t" x="346" y="82">Hybrid</text>
-  <text class="t" x="346" y="112">search</text>
-  <text class="s" x="346" y="148">vector + keyword</text>
-
-  <!-- LLM wiki -->
-  <rect class="box" x="632" y="40" width="200" height="140" rx="12"/>
-  <text class="t" x="652" y="82">LLM wiki</text>
-  <text class="s" x="652" y="116">projects and</text>
-  <text class="s" x="652" y="142">features</text>
-
-  <!-- Code index -->
-  <rect class="box" x="326" y="310" width="200" height="140" rx="12"/>
-  <text class="t" x="346" y="352">Code index</text>
-  <text class="s" x="346" y="386">embeddings and</text>
-  <text class="s" x="346" y="412">keywords</text>
-
   <!-- Codebase -->
-  <rect class="box" x="632" y="310" width="200" height="140" rx="12"/>
-  <text class="t" x="652" y="352">Codebase</text>
-  <text class="s" x="652" y="386">20+ projects</text>
+  <rect class="box" x="20" y="170" width="170" height="140" rx="12"/>
+  <text class="t" x="40" y="212">Codebase</text>
+  <text class="s" x="40" y="246">20+ projects</text>
 
-  <!-- Agent <-> Search -->
-  <line class="a" x1="222" y1="88" x2="322" y2="88" marker-end="url(#g)"/>
-  <text class="lbl" x="232" y="74">question</text>
-  <line class="a" x1="324" y1="138" x2="224" y2="138" marker-end="url(#g)"/>
-  <text class="lbl" x="232" y="164">matches</text>
-  <text class="lbl" x="232" y="186">+ citations</text>
+  <!-- LLM wiki (built) -->
+  <rect class="box hl" x="326" y="40" width="210" height="140" rx="12"/>
+  <text class="t" x="346" y="82">LLM wiki</text>
+  <text class="s" x="346" y="116">Markdown pages</text>
+  <text class="s" x="346" y="142">per project, feature</text>
 
-  <!-- Search <-> Wiki -->
-  <line class="a" x1="528" y1="88" x2="628" y2="88" marker-end="url(#g)"/>
-  <text class="lbl" x="538" y="74">lookup</text>
-  <line class="a" x1="630" y1="138" x2="530" y2="138" marker-end="url(#g)"/>
-  <text class="lbl" x="538" y="164">feature</text>
-  <text class="lbl" x="538" y="186">pages</text>
+  <!-- Hybrid code search (built) -->
+  <rect class="box hl" x="326" y="300" width="210" height="140" rx="12"/>
+  <text class="t" x="346" y="342">Code search</text>
+  <text class="s" x="346" y="376">vector + keyword</text>
+  <text class="s" x="346" y="402">index of the code</text>
 
-  <!-- Search <-> Code index -->
-  <line class="a" x1="396" y1="182" x2="396" y2="306" marker-end="url(#g)"/>
-  <text class="lbl" x="382" y="250" text-anchor="end">query</text>
-  <line class="a" x1="456" y1="308" x2="456" y2="184" marker-end="url(#g)"/>
-  <text class="lbl" x="470" y="240">ranked</text>
-  <text class="lbl" x="470" y="262">code</text>
+  <!-- AI agent -->
+  <rect class="box" x="642" y="170" width="190" height="140" rx="12"/>
+  <text class="t" x="662" y="212">AI agent</text>
+  <text class="s" x="662" y="246">answers with</text>
+  <text class="s" x="662" y="270">citations, reuses</text>
+  <text class="s" x="662" y="294">features</text>
 
-  <!-- Codebase -> Wiki / Code index (build time) -->
-  <line class="d" x1="732" y1="308" x2="732" y2="186" marker-end="url(#gr)"/>
-  <text class="dl" x="718" y="250" text-anchor="end">documented</text>
-  <line class="d" x1="630" y1="380" x2="532" y2="380" marker-end="url(#gr)"/>
-  <text class="dl" x="546" y="368">indexed</text>
+  <!-- Build side (scheduled) -->
+  <path class="d" d="M192,215 H230 V110 H322" marker-end="url(#gr)"/>
+  <text class="dl" x="242" y="150">LLM</text>
+  <text class="dl" x="242" y="172">writes</text>
+  <path class="d" d="M192,265 H230 V370 H322" marker-end="url(#gr)"/>
+  <text class="dl" x="242" y="310">chunked,</text>
+  <text class="dl" x="242" y="332">indexed</text>
+
+  <!-- Agent reads the wiki files directly -->
+  <path class="a" d="M538,110 H737 V166" marker-end="url(#g)"/>
+  <text class="lbl" x="556" y="98">reads pages</text>
+
+  <!-- Agent <-> code search -->
+  <path class="a" d="M690,312 V345 H540" marker-end="url(#g)"/>
+  <text class="lbl" x="556" y="335">query</text>
+  <path class="a" d="M538,395 H770 V316" marker-end="url(#g)"/>
+  <text class="lbl" x="556" y="421">ranked code</text>
+  <text class="lbl" x="556" y="443">+ file paths</text>
+
+  <!-- Legend -->
+  <line class="d" x1="20" y1="439" x2="53" y2="439"/>
+  <text class="dl" x="64" y="445">scheduled rebuild</text>
 </svg>
 </body>
 </html>
