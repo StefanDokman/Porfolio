@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; padding: 0; background: #282828; }
+  svg { display: block; font-family: Roboto, sans-serif; }
+  .box { fill: #1f1f1f; stroke: #494949; stroke-width: 1.5; }
+  .box.hl { stroke: #91C01D; stroke-width: 2.5; }
+  .t { fill: #fff; font-weight: 700; font-size: 24px; }
+  .s { fill: #bbb; font-size: 18px; }
+  .lbl { fill: #91C01D; font-size: 18px; }
+  .dl { fill: #999; font-size: 18px; }
+  .a { stroke: #91C01D; stroke-width: 2.5; fill: none; }
+  .d { stroke: #888; stroke-width: 2; fill: none; stroke-dasharray: 7 6; }
+</style>
+</head>
+<body>
+<svg width="852" height="480" viewBox="0 0 852 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#91C01D"/>
+    </marker>
+    <marker id="gr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888"/>
+    </marker>
+  </defs>
+
+  <!-- AI agent -->
+  <rect class="box" x="20" y="40" width="200" height="140" rx="12"/>
+  <text class="t" x="40" y="82">AI agent</text>
+  <text class="s" x="40" y="116">working in any</text>
+  <text class="s" x="40" y="142">project</text>
+
+  <!-- Hybrid search (highlighted) -->
+  <rect class="box hl" x="326" y="40" width="200" height="140" rx="12"/>
+  <text class="t" x="346" y="82">Hybrid</text>
+  <text class="t" x="346" y="112">search</text>
+  <text class="s" x="346" y="148">vector + keyword</text>
+
+  <!-- LLM wiki -->
+  <rect class="box" x="632" y="40" width="200" height="140" rx="12"/>
+  <text class="t" x="652" y="82">LLM wiki</text>
+  <text class="s" x="652" y="116">projects and</text>
+  <text class="s" x="652" y="142">features</text>
+
+  <!-- Code index -->
+  <rect class="box" x="326" y="310" width="200" height="140" rx="12"/>
+  <text class="t" x="346" y="352">Code index</text>
+  <text class="s" x="346" y="386">embeddings and</text>
+  <text class="s" x="346" y="412">keywords</text>
+
+  <!-- Codebase -->
+  <rect class="box" x="632" y="310" width="200" height="140" rx="12"/>
+  <text class="t" x="652" y="352">Codebase</text>
+  <text class="s" x="652" y="386">20+ projects</text>
+
+  <!-- Agent <-> Search -->
+  <line class="a" x1="222" y1="88" x2="322" y2="88" marker-end="url(#g)"/>
+  <text class="lbl" x="232" y="74">question</text>
+  <line class="a" x1="324" y1="138" x2="224" y2="138" marker-end="url(#g)"/>
+  <text class="lbl" x="232" y="164">matches</text>
+  <text class="lbl" x="232" y="186">+ citations</text>
+
+  <!-- Search <-> Wiki -->
+  <line class="a" x1="528" y1="88" x2="628" y2="88" marker-end="url(#g)"/>
+  <text class="lbl" x="538" y="74">lookup</text>
+  <line class="a" x1="630" y1="138" x2="530" y2="138" marker-end="url(#g)"/>
+  <text class="lbl" x="538" y="164">feature</text>
+  <text class="lbl" x="538" y="186">pages</text>
+
+  <!-- Search <-> Code index -->
+  <line class="a" x1="396" y1="182" x2="396" y2="306" marker-end="url(#g)"/>
+  <text class="lbl" x="382" y="250" text-anchor="end">query</text>
+  <line class="a" x1="456" y1="308" x2="456" y2="184" marker-end="url(#g)"/>
+  <text class="lbl" x="470" y="240">ranked</text>
+  <text class="lbl" x="470" y="262">code</text>
+
+  <!-- Codebase -> Wiki / Code index (build time) -->
+  <line class="d" x1="732" y1="308" x2="732" y2="186" marker-end="url(#gr)"/>
+  <text class="dl" x="718" y="250" text-anchor="end">documented</text>
+  <line class="d" x1="630" y1="380" x2="532" y2="380" marker-end="url(#gr)"/>
+  <text class="dl" x="546" y="368">indexed</text>
+</svg>
+</body>
+</html>
