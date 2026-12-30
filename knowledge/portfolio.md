@@ -2,17 +2,17 @@
 title: Stefan Dokman – Portfolio
 ---
 
-# Stefan Dokman – Game Developer portfolio
+# Stefan Dokman – Software Developer portfolio
 
 Source: https://portfolio.stefandokman.com. This file restates everything shown on the portfolio site as plain text. The site has four tabs: Neuroblast, Code Havoc, Web Projects and Earlier Projects.
 
 ## Summary
 
-Stefan Dokman is a game developer: a Unity gameplay developer with 4 years of experience shipping mobile games, with strong shader and rendering skills for low-end Android devices. Stefan also builds multiplayer web games with PixiJS on Cloudflare Workers.
+Stefan Dokman is a software developer with 4 years of professional experience across mobile games, web applications and AI tools. Stefan's work includes Unity games for Android, with strong shader and rendering skills for low-end devices, and multiplayer web games built with PixiJS on Cloudflare Workers.
 
 - Current role: Unity Developer at Neuroblast, August 2025 – present.
 - Previous role: Unity Developer at Code Havoc, 2022 – 2025.
-- Areas listed on the site: Unity, game development, shaders, HLSL, mobile game optimization, PixiJS, Cloudflare Workers.
+- Areas listed on the site: software development, Unity, game development, shaders, HLSL, mobile game optimization, PixiJS, Cloudflare Workers.
 
 ## Contact and links
 
@@ -26,11 +26,11 @@ Stefan Dokman is a game developer: a Unity gameplay developer with 4 years of ex
 
 The About section of the site, restated:
 
-- Stefan started learning programming in the second year of high school, and it wasn't long before Stefan began making games.
+- Stefan started learning programming in the second year of high school, and it wasn't long before Stefan began building personal projects.
 - Stefan's first project was a 2D platformer; looking back at it is a good reminder of how much Stefan has grown as a developer.
-- Curiosity about how games work behind the scenes has always driven Stefan to keep learning.
-- Stefan has been using Unity for a few years and enjoys experimenting with new concepts, features and tools.
-- College deepened Stefan's understanding of algorithms, memory and core programming principles, and Stefan's passion for games has only grown stronger.
+- Curiosity about how things work behind the scenes has always driven Stefan to keep learning.
+- Stefan has been developing software professionally for a few years, from mobile games to web applications and AI tools, and enjoys experimenting with new concepts, languages and technologies.
+- College deepened Stefan's understanding of algorithms, memory and core programming principles, and Stefan's passion for building software has only grown stronger.
 - Stefan welcomes questions about the projects, or people who just want to connect, by email or LinkedIn.
 
 ## Neuroblast · Unity Developer · August 2025 – present
