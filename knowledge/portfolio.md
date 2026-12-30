@@ -8,7 +8,13 @@ Source: https://portfolio.stefandokman.com. This file restates everything shown 
 
 ## Summary
 
-Stefan Dokman is a software developer with 4 years of professional experience across mobile games, web applications and AI tools. Stefan's work includes Unity games for Android, with strong shader and rendering skills for low-end devices, and multiplayer web games built with PixiJS on Cloudflare Workers.
+Stefan Dokman is a software developer with 4 years of professional experience across mobile games, web applications and AI tools.
+
+- Mobile games: Unity games for Android at Neuroblast and Code Havoc, with strong shader and rendering skills for low-end devices.
+- Web applications: multiplayer web games built with PixiJS on Cloudflare Workers, and a client WordPress website (Zero Tenacity) with custom PHP plugins, an e-commerce page and external API integrations.
+- AI tools: a codebase wiki and code search that AI agents use at Neuroblast, and the AI chat on this portfolio.
+
+Roles and areas:
 
 - Current role: Unity Developer at Neuroblast, August 2025 – present.
 - Previous role: Unity Developer at Code Havoc, 2022 – 2025.
@@ -16,7 +22,7 @@ Stefan Dokman is a software developer with 4 years of professional experience ac
 
 ## Contact and links
 
-- Email: stefandokman@hotmail.com. The Code Havoc and Earlier Projects entries on the site each have an "Ask me about this project" link that opens an email to this address.
+- Email: stefandokman@hotmail.com. The Code Havoc games and the Earlier Projects entries on the site each have an "Ask me about this project" link that opens an email to this address.
 - LinkedIn: https://linkedin.com/in/stefandokman
 - GitHub: https://github.com/StefanDokman
 - CV (PDF on Google Drive): https://drive.google.com/file/d/1pq_L5-YweULOI_2ZdV7VGmYtgKnV6b6A/view?usp=sharing
@@ -331,11 +337,16 @@ An index for questions like "has Stefan worked with X?". Each item names the pro
 
 - Shaders and rendering: vertex shaders that curve the screen or world (Honey Road, Endless Runner); a vertex shader for 2D water waves (Turtle Quest); custom lighting models to reduce shader overhead (Honey Road, World Traveler); dithering-based transparency (Honey Road, World Traveler); distance-based sunset shading (Honey Road); a single-pass toon shader with stylised lighting and outlines (Endless Runner); an HLSL dissolve shader (Texture Erosion Shader); baked lightmaps and light probes (Platformer 3D).
 - Performance and optimization: object pooling (Honey Road, World Traveler, Turtle Quest, Gear Up, Space Scout, Endless Runner, Twin Stick Shooter); custom LOD solutions (World Traveler); performance and device-specific bugs across a wide range of Android hardware (Code Havoc).
-- Physics and movement: Ackermann steering geometry (Honey Road); a configurable vehicle controller (World Traveler); tuned PhysX rigidbody ball physics (Golf); custom physics instead of the physics engine (Endless Runner, Fluffy Rush's jumping and hit reactions); a kinematic character controller (First Person Shooter); custom movement combined with Unity collision detection (Platformer 3D).
+- Physics and movement: Ackermann steering geometry (Honey Road); a configurable vehicle controller (World Traveler); tuned PhysX rigidbody ball physics (Golf); custom ball physics with angle-based paddle control (Brick Breaker); path-based movement (Traffic Puzzle, Marble Shooter); custom physics instead of the physics engine (Endless Runner, Fluffy Rush's jumping and hit reactions); a kinematic character controller (First Person Shooter); custom movement combined with Unity collision detection (Platformer 3D); a time-slow ability on a custom time system (Twin Stick Shooter).
 - Cameras: a camera rig with handmade speculative collision detection (World Traveler); a ball-following camera that hands control to the player (Golf).
 - Architecture and data-driven design: ScriptableObject-driven content (Pick It Up, First Person Shooter); levels stored as data (Brick Breaker at Code Havoc); full rules engines (Backgammon, Flip 7, Hold'em, Blackjack); semi-procedural level generation (Match 3 and Runner at Code Havoc).
 - Animation, UI and effects: Bézier-curve animations and a UI height meter (Gear Up); Unity Animator (Fluffy Rush, Endless Runner); particle effects and a UI progress meter (Fairy); touch controls (Golf, Traffic Puzzle, Block Puzzle, Backgammon).
 - Monetization: rewarded, interstitial and banner ads built into the gameplay loop (Runner); ads, audio and VFX integration (Code Havoc).
-- Multiplayer and backend: server-authoritative multiplayer on Cloudflare Workers with Durable Objects, WebSockets and the WebSocket Hibernation API, server alarms for turn timers, hidden information so players see only their own cards, disconnect and reconnect handling, invite links, and basic-strategy bots (the games on the Web Projects tab).
-- Testing: unit tests plus fuzzed or randomized full-game runs (Flip 7, Hold'em, Blackjack).
-- Languages and tools named on the site: Unity, HLSL, TypeScript, JavaScript, PixiJS, Cloudflare Workers.
+- AI tools and LLM integration: a code search and LLM-written wiki for AI agents, with Tree-sitter parsing, a local embedding model, combined vector (semantic) and keyword search in LanceDB, and an MCP server (Codebase Wiki & Code Search); a chat that calls Claude through the Anthropic TypeScript SDK, with cited documents, prompt caching and streamed answers (Portfolio AI Chat).
+- Automation: a scheduled CI pipeline that re-indexes only what changed across 20+ repositories (Codebase Wiki & Code Search); a build step that compiles Markdown notes into the Worker (Portfolio AI Chat).
+- Multiplayer and backend: server-authoritative multiplayer on Cloudflare Workers with Durable Objects, WebSockets and the WebSocket Hibernation API, server alarms for turn timers, hidden information so players see only their own cards, disconnect and reconnect handling, invite links, and basic-strategy bots (the three multiplayer card games on the Web Projects tab: Flip 7, Hold'em and Blackjack).
+- Other server-side work on Cloudflare: a slot engine that resolves every round on the server, with each player's balance in a Durable Object (Forest Feast); budget and rate limits enforced by a Durable Object with SQLite storage, and server-sent events (Portfolio AI Chat); a search index on Cloudflare R2 (Codebase Wiki & Code Search).
+- Websites and WordPress: custom WordPress plugins in PHP, an e-commerce page, external API integrations and ongoing maintenance for a client (Zero Tenacity).
+- Testing: unit tests plus fuzzed or randomized full-game runs (Flip 7, Hold'em, Blackjack); unit tests plus a Monte Carlo run of 10 million spins (Forest Feast).
+- Languages named on the site: TypeScript, JavaScript, Python, PHP, HLSL.
+- Tools and platforms named on the site: Unity, PixiJS, Cloudflare Workers, Durable Objects and R2, WordPress, the Claude API, Tree-sitter, LanceDB, MCP.
