@@ -35,7 +35,7 @@ When a limit is hit, the chat shows a friendly message with the email address.
 
 ## Cost
 
-The knowledge is currently about 5,000 tokens. Rough cost per visitor conversation of about four questions:
+The knowledge is currently about 8,500 tokens. Rough cost per visitor conversation of about four questions:
 
 | Model | Per conversation | Conversations for $5 |
 |---|---|---|
