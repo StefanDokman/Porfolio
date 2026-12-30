@@ -1,6 +1,6 @@
-# Stefan Dokman – Game Developer
+# Stefan Dokman – Software Developer
 
-> Stefan Dokman is a Unity gameplay developer with 4 years of experience shipping mobile games, with strong shader and rendering skills for low-end Android. He also builds multiplayer web games with PixiJS on Cloudflare Workers.
+> Stefan Dokman is a software developer with 4 years of professional experience across mobile games, web applications and AI tools. His work includes Unity games for Android, with strong shader and rendering skills for low-end devices, and multiplayer web games built with PixiJS on Cloudflare Workers.
 
 This file summarizes the projects on the portfolio at https://portfolio.stefandokman.com as plain text. Commercial titles can't be linked: Neuroblast games ship through the company's own Android platform, and Code Havoc games were released under clients' own names and brands.
 
